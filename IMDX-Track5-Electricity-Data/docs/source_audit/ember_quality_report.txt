@@ -1,0 +1,19 @@
+EMBER DATA QUALITY REPORT
+========================================
+Total records: 1965
+Countries represented: 19
+Years: 2010-2024
+Sources: 7
+Duplicate records: 0
+Missing country-source combinations: 9
+
+MISSING COMBINATIONS:
+Australia - Nuclear
+Indonesia - Nuclear
+Vietnam - Coal
+Vietnam - Gas
+Vietnam - Other fossil
+Vietnam - Nuclear
+Vietnam - Hydro
+Vietnam - Wind
+Vietnam - Solar

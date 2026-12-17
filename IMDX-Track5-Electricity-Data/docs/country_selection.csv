@@ -1,0 +1,21 @@
+selection_no,country,iso3,coverage_group,selection_reason,data_quality_watchlist
+1,India,IND,Emerging,Compulsory country; large and diverse electricity mix,No
+2,United States,USA,High income,Compulsory country; large electricity market,No
+3,Germany,DEU,High income,Compulsory country; renewable-energy transition,No
+4,China,CHN,Emerging,Compulsory country; large coal and renewable generation,No
+5,Brazil,BRA,Emerging,Compulsory country; significant hydro generation,No
+6,South Africa,ZAF,Emerging,Compulsory country; coal-dependent electricity system,No
+7,Japan,JPN,High income,Nuclear and thermal generation changes,No
+8,France,FRA,High income,Significant nuclear generation,No
+9,United Kingdom,GBR,High income,Wind and gas generation trends,No
+10,Canada,CAN,High income,Hydro-dominated electricity generation,No
+11,Australia,AUS,High income,Coal-to-renewables transition,No
+12,Indonesia,IDN,Emerging,Coal and geothermal generation,No
+13,Vietnam,VNM,Emerging,Rapid growth in solar and coal generation,No
+14,Pakistan,PAK,Developing,Potential fiscal-year and reporting differences,Yes - investigate
+15,Bangladesh,BGD,Developing,Potential incomplete historical reporting,Yes - investigate
+16,Nepal,NPL,Developing,Hydro-heavy mix and potential reporting gaps,Yes - investigate
+17,Nigeria,NGA,Developing,Potential gaps in generation reporting,Yes - investigate
+18,Kenya,KEN,Developing,Geothermal and hydro reporting differences,Yes - investigate
+19,Ethiopia,ETH,Developing,Potential historical data gaps,Yes - investigate
+20,Argentina,ARG,Emerging,Economic and reporting changes,No

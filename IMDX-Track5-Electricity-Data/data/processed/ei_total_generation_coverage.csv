@@ -1,0 +1,21 @@
+country,iso3,available_years,first_year,last_year,expected_years,coverage_status
+Argentina,ARG,15,2010.0,2024.0,15,Complete
+Australia,AUS,15,2010.0,2024.0,15,Complete
+Bangladesh,BGD,15,2010.0,2024.0,15,Complete
+Brazil,BRA,15,2010.0,2024.0,15,Complete
+Canada,CAN,15,2010.0,2024.0,15,Complete
+China,CHN,15,2010.0,2024.0,15,Complete
+Ethiopia,ETH,0,,,15,Incomplete
+France,FRA,15,2010.0,2024.0,15,Complete
+Germany,DEU,15,2010.0,2024.0,15,Complete
+India,IND,15,2010.0,2024.0,15,Complete
+Indonesia,IDN,15,2010.0,2024.0,15,Complete
+Japan,JPN,15,2010.0,2024.0,15,Complete
+Kenya,KEN,0,,,15,Incomplete
+Nepal,NPL,0,,,15,Incomplete
+Nigeria,NGA,0,,,15,Incomplete
+Pakistan,PAK,15,2010.0,2024.0,15,Complete
+South Africa,ZAF,15,2010.0,2024.0,15,Complete
+United Kingdom,GBR,15,2010.0,2024.0,15,Complete
+United States,USA,15,2010.0,2024.0,15,Complete
+Vietnam,VNM,15,2010.0,2024.0,15,Complete

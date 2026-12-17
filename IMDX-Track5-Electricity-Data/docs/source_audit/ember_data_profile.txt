@@ -1,0 +1,93 @@
+EMBER DATASET PROFILE
+============================================================
+TOTAL ROWS: 104169
+TOTAL COLUMNS: 24
+
+COLUMN NAMES:
+0. Area
+1. ISO 3 code
+2. Year
+3. Area type
+4. Electricity source
+5. Is aggregated source
+6. Generation (TWh)
+7. Generation YoY change (TWh)
+8. Generation YoY change (%)
+9. Share of generation (%)
+10. Share of generation YoY change (% points)
+11. Capacity (GW)
+12. Emissions (MtCO2e)
+13. Emissions YoY change (MtCO2e)
+14. Emissions YoY change (%)
+15. Share of emissions (%)
+16. Emissions intensity (gCO2e/kWh)
+17. Continent
+18. Ember region
+19. EU member
+20. OECD member
+21. G20 member
+22. G7 member
+23. ASEAN member
+
+DATA TYPES:
+Area                                             str
+ISO 3 code                                       str
+Year                                           int64
+Area type                                        str
+Electricity source                               str
+Is aggregated source                            bool
+Generation (TWh)                             float64
+Generation YoY change (TWh)                  float64
+Generation YoY change (%)                    float64
+Share of generation (%)                      float64
+Share of generation YoY change (% points)    float64
+Capacity (GW)                                float64
+Emissions (MtCO2e)                           float64
+Emissions YoY change (MtCO2e)                float64
+Emissions YoY change (%)                     float64
+Share of emissions (%)                       float64
+Emissions intensity (gCO2e/kWh)              float64
+Continent                                        str
+Ember region                                     str
+EU member                                       bool
+OECD member                                     bool
+G20 member                                      bool
+G7 member                                       bool
+ASEAN member                                    bool
+
+MISSING VALUES:
+Area                                             0
+ISO 3 code                                    6266
+Year                                             0
+Area type                                        0
+Electricity source                               0
+Is aggregated source                             0
+Generation (TWh)                                 0
+Generation YoY change (TWh)                   3745
+Generation YoY change (%)                    36256
+Share of generation (%)                          0
+Share of generation YoY change (% points)     3745
+Capacity (GW)                                28282
+Emissions (MtCO2e)                            6307
+Emissions YoY change (MtCO2e)                 9828
+Emissions YoY change (%)                     48382
+Share of emissions (%)                        6307
+Emissions intensity (gCO2e/kWh)              39749
+Continent                                     6266
+Ember region                                  6266
+EU member                                        0
+OECD member                                      0
+G20 member                                       0
+G7 member                                        0
+ASEAN member                                     0
+
+DUPLICATE ROWS: 0
+YEAR RANGE: 1985 - 2025
+
+FIRST 5 ROWS:
+ Area ISO 3 code  Year Area type Electricity source  Is aggregated source  Generation (TWh)  Generation YoY change (TWh)  Generation YoY change (%)  Share of generation (%)  Share of generation YoY change (% points)  Capacity (GW)  Emissions (MtCO2e)  Emissions YoY change (MtCO2e)  Emissions YoY change (%)  Share of emissions (%)  Emissions intensity (gCO2e/kWh) Continent Ember region  EU member  OECD member  G20 member  G7 member  ASEAN member
+ASEAN        NaN  2000    Region              Solar                 False             0.070                          NaN                        NaN                    0.016                                        NaN           0.00               0.003                            NaN                       NaN                   0.001                           42.857       NaN          NaN      False        False       False      False         False
+ASEAN        NaN  2000    Region               Wind                 False             0.000                          NaN                        NaN                    0.000                                        NaN           0.00               0.000                            NaN                       NaN                   0.000                              NaN       NaN          NaN      False        False       False      False         False
+ASEAN        NaN  2000    Region              Hydro                 False            53.332                          NaN                        NaN                   12.540                                        NaN          15.22               1.267                            NaN                       NaN                   0.506                           23.757       NaN          NaN      False        False       False      False         False
+ASEAN        NaN  2000    Region          Bioenergy                 False            10.794                          NaN                        NaN                    2.538                                        NaN           2.18               2.340                            NaN                       NaN                   0.934                          216.787       NaN          NaN      False        False       False      False         False
+ASEAN        NaN  2000    Region   Other renewables                 False            16.928                          NaN                        NaN                    3.980                                        NaN           0.15               0.637                            NaN                       NaN                   0.254                           37.630       NaN          NaN      False        False       False      False         False
